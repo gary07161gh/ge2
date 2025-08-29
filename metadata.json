@@ -1,0 +1,5 @@
+{
+  "name": "OSRS Flipping Highlights",
+  "description": "A real-time dashboard for Old School RuneScape Grand Exchange flipping highlights, showing item prices, margins, ROI, and volume, with filtering and sorting capabilities. Data is sourced from the OSRS Wiki API.",
+  "requestFramePermissions": []
+}
